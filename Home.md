@@ -15,3 +15,6 @@ table = str.maketrans(dict.fromkeys('0123456789'))
 '123hello.jpg'.translate(table)
 
 'hello.jpg'
+
+**Classes**
+
