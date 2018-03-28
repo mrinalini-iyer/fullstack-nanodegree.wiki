@@ -1,4 +1,7 @@
-How to Download and Install the Twilio Package
+**Twilio documentation page:**
+https://www.twilio.com/docs/libraries/python
+
+**How to Download and Install the Twilio Package**
 These instructions cover installing Twilio on Windows, Macintosh and Linux computers.
 
 Preface
